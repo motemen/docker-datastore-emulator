@@ -1,4 +1,4 @@
-FROM google/cloud-sdk:594.0.1
+FROM google/cloud-sdk:595.0.0
 
 # use with -e CLOUDSDK_CORE_PROJECT=...,
 
